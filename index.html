@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stroudsburg Seventh-day Adventist Church | Digital Bulletin</title>
+  <title>Stroudsburg Seventh-day Adventist Church | Thanksgiving &amp; Midweek Momentum</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -241,73 +241,207 @@
       margin-bottom: 1.75rem;
     }
 
-    /* Grid Layouts */
-    .grid-today {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.5rem;
+    /* Thanksgiving Banner */
+    .thanksgiving-banner {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      margin-bottom: 2.25rem;
+      box-shadow: var(--shadow-lg);
+      border-top: 5px solid var(--accent);
+      position: relative;
     }
 
-    .card-today {
-      background: var(--surface-alt);
-      border-radius: var(--radius-md);
-      padding: 1.5rem;
-      border: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-    }
-
-    .card-tag {
+    .thanksgiving-badge {
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+      gap: 0.5rem;
+      background: rgba(212, 163, 89, 0.2);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-size: 0.82rem;
       font-weight: 700;
-      padding: 0.25rem 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.3rem 0.85rem;
       border-radius: 999px;
-      margin-bottom: 0.85rem;
-      width: fit-content;
+      margin-bottom: 1rem;
     }
 
-    .tag-blue {
-      background: #e2e8f0;
-      color: var(--primary-dark);
+    .thanksgiving-banner h2 {
+      font-family: var(--font-serif);
+      font-size: 2.15rem;
+      line-height: 1.25;
+      color: #ffffff;
+      margin-bottom: 1rem;
     }
 
-    .tag-gold {
-      background: #fef3c7;
-      color: #92400e;
+    .thanksgiving-banner h2 span {
+      color: var(--accent);
+      font-style: italic;
     }
 
-    .tag-amber {
-      background: #fef3c7;
-      color: #92400e;
+    .thanksgiving-banner p {
+      font-size: 1.02rem;
+      color: #e2e8f0;
+      line-height: 1.75;
+      margin-bottom: 1.15rem;
     }
 
-    .tag-green {
-      background: #dcfce7;
-      color: #166534;
+    .thanksgiving-scripture {
+      background: rgba(255, 255, 255, 0.08);
+      border-left: 4px solid var(--accent);
+      padding: 1.15rem 1.5rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.5rem 0;
+      font-style: italic;
+      color: #f8fafc;
+      font-size: 1rem;
     }
 
-    .tag-red {
-      background: #fee2e2;
-      color: #991b1b;
+    .thanksgiving-charge {
+      background: rgba(212, 163, 89, 0.12);
+      border: 1px solid rgba(212, 163, 89, 0.4);
+      border-radius: var(--radius-md);
+      padding: 1.35rem 1.5rem;
+      margin-top: 1.25rem;
     }
 
-    .card-today h3 {
-      font-size: 1.18rem;
-      color: var(--primary-dark);
-      margin-bottom: 0.55rem;
-    }
-
-    .card-today p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      line-height: 1.6;
+    .thanksgiving-charge h3 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--accent);
       margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .thanksgiving-charge p {
+      font-size: 0.96rem;
+      color: #f1f5f9;
+      margin-bottom: 0;
+      line-height: 1.65;
+    }
+
+    /* Article Content */
+    .article-content {
+      font-size: 1.02rem;
+      color: #334155;
+      line-height: 1.8;
+    }
+
+    .article-content p {
+      margin-bottom: 1.25rem;
+    }
+
+    .article-heading {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--primary-dark);
+      margin: 1.75rem 0 0.75rem;
+      font-weight: 700;
+    }
+
+    .principle-list {
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .principle-list li {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.35rem;
+      font-size: 0.97rem;
+      color: #334155;
+      line-height: 1.65;
+    }
+
+    .principle-list li strong {
+      color: var(--primary-dark);
+    }
+
+    .reflection-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      padding: 1.5rem;
+      border-radius: var(--radius-sm);
+      margin: 1.75rem 0;
+    }
+
+    .reflection-box h4 {
+      font-size: 1.05rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.65rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .reflection-box h4 i {
+      color: var(--accent);
+    }
+
+    /* Family Life Article Box */
+    .family-life-card {
+      background: var(--surface-alt);
+      border-radius: var(--radius-md);
+      border-left: 5px solid var(--accent);
+      padding: 1.75rem 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .family-life-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .family-life-card p {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+
+    .quote-box {
+      border-left: 4px solid var(--accent);
+      background: #ffffff;
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.25rem 0;
+      font-style: italic;
+      color: var(--primary-dark);
+    }
+
+    .challenge-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.25rem 1.5rem;
+      margin: 1.25rem 0;
+    }
+
+    .challenge-box h4 {
+      font-size: 1rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .challenge-box h4 i {
+      color: var(--accent);
     }
 
     /* Video / Ministry Spotlight Card */
@@ -329,6 +463,25 @@
       box-shadow: var(--shadow-md);
       border: 1px solid var(--border);
       background: #0f172a;
+    }
+
+    .card-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+      width: fit-content;
+    }
+
+    .tag-blue {
+      background: #e2e8f0;
+      color: var(--primary-dark);
     }
 
     /* Allergen Alert Box */
@@ -739,13 +892,13 @@
         <span>Stroudsburg SDA</span>
       </a>
       <ul class="nav-links">
-        <li><a href="#today">Today's Focus</a></li>
-        <li><a href="#ministry-video">Ministry Spotlight</a></li>
+        <li><a href="#thanksgiving">Thanksgiving Greeting</a></li>
+        <li><a href="#momentum">Lesson Study</a></li>
+        <li><a href="#liberty">Religious Liberty</a></li>
+        <li><a href="#family-moment">Family Life Moment</a></li>
         <li><a href="#banquet">Year-End Banquet</a></li>
         <li><a href="#features">Event Flyers</a></li>
-        <li><a href="#rhythms">Weekly Rhythms</a></li>
         <li><a href="#upcoming">Upcoming</a></li>
-        <li><a href="#conference">PA Conference</a></li>
         <li>
           <a href="https://www.youtube.com/@StroudsburgSDAChurch/" target="_blank" rel="noopener" class="nav-btn-youtube">
             <i class="fa-brands fa-youtube"></i> Watch Live
@@ -759,13 +912,13 @@
   <header class="hero">
     <div class="hero-content">
       <div class="badge-date">
-        <i class="fa-regular fa-calendar"></i> Sabbath, November 21, 2026
+        <i class="fa-regular fa-calendar"></i> Thursday, November 26, 2026 &bull; Thanksgiving Edition
       </div>
-      <h1>Stroudsburg Seventh-day Adventist Church</h1>
-      <p>Welcome to our house of worship. May your heart be renewed and your spirit strengthened by God’s grace and truth today.</p>
+      <h1>Happy Thanksgiving &amp; Midweek Momentum</h1>
+      <p>Giving thanks to God for His faithfulness, testing the spirits by His Word, and caring for one another in the household of faith.</p>
       <div class="hero-actions">
-        <a href="#today" class="btn btn-accent"><i class="fa-solid fa-bell"></i> Today's Announcements</a>
-        <a href="https://www.youtube.com/@StroudsburgSDAChurch/" target="_blank" rel="noopener" class="btn btn-outline-light"><i class="fa-brands fa-youtube"></i> Live Stream</a>
+        <a href="#thanksgiving" class="btn btn-accent"><i class="fa-solid fa-wheat-awn"></i> Thanksgiving Greeting &amp; Charge</a>
+        <a href="#momentum" class="btn btn-outline-light"><i class="fa-solid fa-book-bible"></i> Midweek Momentum</a>
       </div>
     </div>
   </header>
@@ -773,54 +926,176 @@
   <!-- Main Content -->
   <main class="container">
 
-    <!-- Today at Stroudsburg -->
-    <section id="today" class="section-card">
+    <!-- Thanksgiving Greeting & Charge -->
+    <section id="thanksgiving" class="thanksgiving-banner">
+      <div class="thanksgiving-badge">
+        <i class="fa-solid fa-hands-praying"></i> Happy Thanksgiving, Church Family!
+      </div>
+      <h2>Gratitude in Every Season: <span>A Thanksgiving Greeting &amp; Charge</span></h2>
+      <p>
+        Warmest Thanksgiving greetings to every household of the Stroudsburg Seventh-day Adventist Church! Today, as we gather around tables with family, friends, and neighbors, we pause to lift our hearts in gratitude to our Heavenly Father. Through every mountain and valley of 2026, God has sustained us, guided our congregation, and poured out His mercies anew each morning.
+      </p>
+      <p>
+        Whether your table today is full of laughter or your heart is quietly holding onto hope through a difficult season, remember that you are deeply loved by God and cherished by your church family.
+      </p>
+
+      <div class="thanksgiving-scripture">
+        “Give thanks to the Lord, for he is good; his love endures forever.”<br>
+        <strong style="font-style: normal; color: var(--accent); font-size: 0.92rem;">— Psalm 107:1 (NIV)</strong>
+      </div>
+
+      <div class="thanksgiving-charge">
+        <h3><i class="fa-solid fa-fire-flame-curved"></i> Our Thanksgiving Charge</h3>
+        <p>
+          True biblical gratitude never stops at the dinner table—it overflows into action. As we enter this holiday season, let us carry our thanksgiving into the community around us: check in on someone who may be spending the holiday alone, share generously with our ongoing Pathfinder food and blanket drives, speak words of grace to one another, and be the hands and feet of Jesus wherever He places us. May our lives be a living thank-offering to the Lord today and every day!
+        </p>
+      </div>
+    </section>
+
+    <!-- 1. Midweek Momentum -->
+    <section id="momentum" class="section-card">
       <h2 class="section-title">
-        <i class="fa-solid fa-bullhorn"></i> Today at Stroudsburg
+        <i class="fa-solid fa-book-open"></i> Midweek Momentum: Testing the Prophets &mdash; Recognizing God's Voice
       </h2>
-      <p class="section-subtitle">Announcements and ministry notices for Sabbath, November 21, 2026</p>
+      <p class="section-subtitle">Sabbath School Lesson Study Preview: Testing the Prophets</p>
 
-      <div class="grid-today">
-        <!-- Adventurer Club -->
-        <div class="card-today">
-          <div>
-            <span class="card-tag tag-blue"><i class="fa-solid fa-child"></i> Adventurer Ministry</span>
-            <h3>Stroudsburg Gems Adventurer Club</h3>
-            <p>The Stroudsburg Gems Adventurer Club will meet today from <strong>4:00 to 5:30 PM</strong>.</p>
-          </div>
+      <div class="article-content">
+        <p>In a world where information is readily available and so many voices claim to speak on behalf of God, how do we distinguish truth from error? This week's Sabbath School lesson, <em>Testing the Prophets</em>, reminds us that God does not expect us to exercise blind faith. Instead, He has given us biblical principles by which we can evaluate those who claim to be His messengers.</p>
+
+        <ul class="principle-list">
+          <li>
+            <strong>Supernatural experiences are not enough.</strong> Miracles, visions, and extraordinary experiences do not necessarily indicate God's presence. Scripture warns us that Satan can also produce supernatural manifestations. We must look beyond the sensational and examine the message itself.
+          </li>
+          <li>
+            <strong>The Bible is our ultimate standard.</strong> God does not contradict Himself. While our understanding of His truth may deepen over time, genuine prophetic messages will never contradict what He has already revealed through Scripture.
+          </li>
+          <li>
+            <strong>Christ must be at the center.</strong> A true messenger of God will uphold the divinity, humanity, and saving ministry of Jesus Christ. Their purpose is not to draw attention to themselves but to lead others into a closer relationship with Him.
+          </li>
+          <li>
+            <strong>By their fruits we shall know them.</strong> God's messengers are not perfect people. However, the direction of their lives, their character, and the impact of their ministry should reflect a genuine commitment to God and His principles.
+          </li>
+          <li>
+            <strong>Fulfilled prophecy provides evidence.</strong> The accuracy of prophetic predictions helps establish their authenticity. However, as we see in Jonah's experience with Nineveh, some prophecies are conditional upon how people respond to God's warnings.
+          </li>
+        </ul>
+
+        <p>As Seventh-day Adventists, we must also be willing to apply these biblical principles when examining the prophetic ministry of Ellen G. White. Our understanding should be grounded in Scripture and a personal, prayerful examination of her writings rather than simply accepting what others have told us.</p>
+
+        <p>Spiritual discernment is not reserved for pastors, theologians, or church leaders. It is a responsibility that belongs to every believer. The more intimately we know God's Word, the better equipped we are to recognize His voice amid the many competing voices around us.</p>
+
+        <div class="reflection-box">
+          <h4><i class="fa-solid fa-compass"></i> Weekly Reflection</h4>
+          <p style="margin-bottom: 0; font-weight: 600; color: var(--primary-dark);">
+            Are we spending enough time studying God's Word for ourselves to recognize when something presented as truth is actually leading us away from Him?
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Religious Liberty: Then & Now -->
+    <section id="liberty" class="section-card">
+      <h2 class="section-title">
+        <i class="fa-solid fa-scale-balanced"></i> Religious Liberty: Then &amp; Now
+      </h2>
+      <p class="section-subtitle">Could It Happen Again? The Lessons of Yesterday and the Warnings of Today</p>
+
+      <div class="article-content">
+        <p>In the late 1800s, Seventh-day Adventists were arrested, fined, and imprisoned for working on Sunday. In 1888, Senator Henry W. Blair introduced legislation seeking to establish Sunday rest under federal law.</p>
+        <p>Our Adventist pioneers recognized the danger. They organized, spoke before Congress, published religious liberty literature, and challenged the idea that government should determine religious observance.</p>
+        <p>More than 130 years later, we must ask: <strong>Could something similar happen again?</strong> And perhaps the more important question is: <strong>Would we recognize the warning signs?</strong></p>
+
+        <h3 class="article-heading">America in 2026: A Changing Religious Landscape</h3>
+        <p>Across America, discussions about the relationship between Christianity and government have intensified. In recent years, several states have advanced legislation concerning religious displays and religious instruction in public schools. Louisiana and Texas, for example, enacted laws requiring displays of the Ten Commandments in public-school classrooms, prompting legal challenges over the constitutional separation of church and state.</p>
+        <p>Meanwhile, debates about Christian nationalism, religious influence in public policy, and the government’s responsibility to protect religious expression continue to shape the national conversation. Some Christians welcome these developments as a restoration of America’s religious heritage. Others, including religious liberty advocates, question whether increased governmental involvement in religion could eventually threaten freedom of conscience.</p>
+        <p>The concern is not that Christians are participating in government. The concern arises when government begins using its authority to promote or enforce religious observance. That distinction is essential.</p>
+
+        <h3 class="article-heading">The Parallel Our Pioneers Would Recognize</h3>
+        <p>Consider what happened in 1888. Supporters of Sunday legislation argued that a common day of rest would benefit society, families, and workers. Those goals sounded reasonable. But Adventists understood that when government establishes a religiously significant day as a legal requirement, people whose convictions differ may face serious consequences.</p>
+        <p>Today, conversations about religion and government often begin with similarly appealing objectives: strengthening families, restoring morality, preserving traditions, and promoting national unity. These goals are not inherently wrong. But history teaches us to ask: <em>At what point does promoting religious values become enforcing religious practice? And who decides which religious beliefs receive government support?</em></p>
+
+        <h3 class="article-heading">What About Sunday Legislation Today?</h3>
+        <p>There is an important distinction we must make. America does not currently have a federal law requiring Sunday worship. Some states continue to maintain Sunday-related restrictions, often called blue laws, governing certain commercial activities. Such laws have historically been justified for both religious and secular reasons. A Sunday closing law is not automatically a law compelling worship.</p>
+        <p>Nevertheless, Adventist history reminds us why legislation involving religiously significant days deserves careful examination. The critical issue is whether government protects a person’s freedom to choose or uses civil authority to compel religious observance.</p>
+
+        <h3 class="article-heading">Ellen White’s Warning</h3>
+        <div class="quote-box">
+          “The dignitaries of church and state will unite to bribe, persuade, or compel all classes to honor the Sunday.”<br>
+          <span style="font-size: 0.9rem; font-weight: 600;">— The Great Controversy, p. 592</span>
+        </div>
+        <p>For Seventh-day Adventists, this warning has long been connected to our understanding of Revelation 13. That chapter describes a future crisis involving worship, civil authority, and economic pressure. Revelation 13:17 speaks of a time when individuals will face restrictions on buying and selling. Revelation 14:12 then identifies God’s faithful people: <em>“Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.”</em></p>
+        <p>The issue is not merely a day. It is worship, obedience, and allegiance to God. But we must be careful not to declare every religious law, political movement, or court decision a fulfillment of prophecy. Prophecy calls us to be watchful, not reckless in our conclusions.</p>
+
+        <h3 class="article-heading">History Also Teaches Us Something Hopeful</h3>
+        <p>There is another lesson from the 1880s that we should not overlook. The Blair Sunday-Rest Bill failed. Our pioneers did not simply predict trouble and wait for it to happen. They acted. They educated their communities, wrote articles, challenged legislation, appealed to lawmakers, defended the rights of religious minorities, and helped establish a religious liberty ministry that continues today. Their example reminds us that Christians can be both prophetically aware and actively engaged in protecting freedom.</p>
+
+        <h3 class="article-heading">What Is Our Responsibility Today?</h3>
+        <p>Religious liberty is not merely the responsibility of pastors, lawyers, or church administrators. Every church member has a role. We can educate ourselves about religious freedom, follow legislative developments, communicate respectfully with elected officials, and defend the rights of those whose beliefs differ from our own. We can also remember that religious liberty begins with how we treat one another. Do we respect another person’s conscience? Do we defend religious freedom only when Adventists are affected? Are we willing to speak when someone’s freedom is threatened, even when we disagree with their beliefs?</p>
+        <p>Our pioneers did not defend religious liberty simply because they feared persecution. They defended it because they believed freedom of conscience was a God-given right.</p>
+
+        <div class="reflection-box">
+          <h4><i class="fa-solid fa-landmark-flag"></i> From the Adventist Archives: Did You Know?</h4>
+          <p style="margin-bottom: 0;">The Seventh-day Adventist Church’s organized religious liberty work traces its roots to the National Religious Liberty Association, established in 1889. What began during an era of Sunday-law prosecutions developed into an international ministry advocating religious freedom. Today, the church continues that work through its Public Affairs and Religious Liberty ministry and the International Religious Liberty Association. The mission remains rooted in the same principle: <strong>Religious freedom must be protected for everyone, not merely for those who share our faith.</strong></p>
         </div>
 
-        <!-- Men's Ministry Breakfast -->
-        <div class="card-today">
-          <div>
-            <span class="card-tag tag-gold"><i class="fa-solid fa-utensils"></i> Men's Ministry</span>
-            <h3>Men’s Caribbean Breakfast</h3>
-            <p>All men are invited to a Men’s Breakfast <strong>tomorrow, Sunday, November 22 at 10:00 AM</strong>. Come out and enjoy a hearty Caribbean Breakfast and fellowship.</p>
+        <div class="quote-box">
+          <strong>Religious Liberty Thought for the Week:</strong><br>
+          The greatest danger is not simply that history might repeat itself. It is that we might forget the lessons history has already taught us. Our pioneers recognized the danger of allowing civil authority to enforce religious observance. They refused to remain silent. They defended their convictions while advocating freedom for others. The question for this generation is not whether we can predict every development ahead. It is whether we will demonstrate the same courage, wisdom, and commitment to principle that our pioneers demonstrated. May we be a people who understand prophecy, cherish freedom, defend conscience, and remain faithful to Christ.<br><br>
+          <em>“Watch ye, stand fast in the faith, quit you like men, be strong.” — 1 Corinthians 16:13</em><br><br>
+          Our history is more than a record of what happened. It is a reminder of what we are called to protect. Religious liberty is not merely an Adventist heritage. It is an Adventist responsibility.
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Family Life Moment Spotlight -->
+    <section id="family-moment" class="section-card">
+      <h2 class="section-title">
+        <i class="fa-solid fa-heart"></i> Family Life Moment | Stronger Together
+      </h2>
+      <p class="section-subtitle">Week 5: Before You Judge, Have You Stopped to Ask, “Are You Okay?”</p>
+
+      <div class="family-life-card">
+        <h3>Before You Judge, Have You Stopped to Ask, “Are You Okay?”</h3>
+        <p>
+          Have you noticed someone becoming unusually quiet, distant, withdrawn, or perhaps not showing up or following through the way they normally would?
+        </p>
+        <p>
+          What’s our first reaction? <em>“What’s wrong with them?” “They’ve changed.” “I don’t like their attitude.” “They’re not dependable anymore.”</em>
+        </p>
+        <p>
+          But have we stopped to consider that the person whose behavior we’re questioning may be fighting a battle we know nothing about? Behind a smile may be a struggling marriage. Behind someone’s silence may be grief, financial difficulties, exhaustion, or overwhelming responsibilities. And behind that person who seems to have it all together may be someone barely holding on.
+        </p>
+        <p style="font-weight: 600; color: var(--primary-dark);">
+          Sometimes we are quick to talk about people when God may be calling us to talk to them. What if, instead of making assumptions, we simply asked, “Are you okay?” And then took the time to genuinely listen.
+        </p>
+        <p>
+          We don’t always need to have the answers. We don’t always need to fix the problem. Sometimes people simply need to know that someone sees them, cares about them, and is willing to walk alongside them.
+        </p>
+
+        <div class="challenge-box">
+          <h4><i class="fa-solid fa-hand-holding-heart"></i> This Week’s Family Life Challenge</h4>
+          <p style="margin-bottom: 0.65rem;">
+            Think of someone in your home, church family, or community who seems a little different lately. Reach out. Make the call. Send the message. Sit beside them.
+          </p>
+          <div class="quote-box" style="margin: 0.5rem 0 0.75rem;">
+            Ask: “How are you really doing? Is there anything I can do to support you?”
           </div>
+          <p style="margin-bottom: 0; font-size: 0.94rem; color: var(--text-muted);">
+            And if they open up, listen without judgment. Don’t rush to offer advice. Be present. Offer to pray with them, and follow up when you can.
+          </p>
         </div>
 
-        <!-- AYS Today -->
-        <div class="card-today">
-          <div>
-            <span class="card-tag tag-blue"><i class="fa-solid fa-users"></i> Youth &amp; Young Adults</span>
-            <h3>AYS Today</h3>
-            <p>Adventist Youth Society (AYS) meets this afternoon at <strong>4:30 PM</strong>.</p>
-          </div>
+        <div class="quote-box">
+          “Carry each other’s burdens, and in this way you will fulfill the law of Christ.”<br>
+          <span style="font-size: 0.9rem; font-weight: 600;">— Galatians 6:2 (NIV)</span>
         </div>
 
-        <!-- Pathfinder Club Drives -->
-        <div class="card-today">
-          <div>
-            <span class="card-tag tag-green"><i class="fa-solid fa-campground"></i> Pathfinder Club Drives</span>
-            <h3>Blanket &amp; Food Drives</h3>
-            <p style="font-size: 0.88rem; color: var(--text);">
-              <strong>Blanket &amp; Sleeping Bag Drive (Through Dec 31):</strong> Collecting new or slightly used blankets and sleeping bags to benefit the homeless. Drop donations in the lobby box.
-            </p>
-            <p style="font-size: 0.88rem; color: var(--text);">
-              <strong>Food Drive (Through Dec 5):</strong> Partnering with Community Services to collect non-perishable food and dried goods (canned goods, cereal, pasta, dried beans, rice, etc.).
-            </p>
-          </div>
-        </div>
+        <p style="margin-bottom: 0.75rem;">
+          <strong>Remember:</strong> We are the household of faith. We are brothers and sisters in Christ. We were never meant to carry life’s burdens alone. Before you criticize, consider. Before you assume, ask. Before you speak about someone, reach out to them. You never know how much someone’s heart may need those three simple words: <strong>“Are you okay?”</strong>
+        </p>
+        <p style="font-weight: 700; color: var(--primary-dark); margin-bottom: 0;">
+          <span style="font-size: 0.9rem; font-weight: 600; color: var(--accent-hover);">— Brought to you by the Family Life Ministries Department &bull; Stronger Together!</span>
+        </p>
       </div>
     </section>
 
@@ -862,7 +1137,7 @@
         <span class="banquet-badge"><i class="fa-solid fa-champagne-glasses"></i> Save the Date — December 19, 2026</span>
         <h2>2026 End of Year <span>Banquet</span></h2>
         <p>
-          The committee is planning a wonderful evening of food, fellowship, fun, and celebration for the entire family! A sign-up sheet will be placed on the church bulletin board. Please add your name to indicate your intention to attend and begin submitting your payments.
+          The committee is planning a wonderful evening of food, fellowship, fun, and celebration for the entire family! A sign-up sheet is posted on the church bulletin board. Please add your name to indicate your intention to attend and begin submitting your payments.
         </p>
         
         <div class="banquet-meta-grid">
@@ -887,7 +1162,7 @@
         <div style="background: rgba(255, 255, 255, 0.08); padding: 1rem 1.25rem; border-radius: var(--radius-sm); border: 1px dashed rgba(255,255,255,0.25);">
           <p style="font-size: 0.92rem; color: #f1f5f9; margin-bottom: 0;">
             <i class="fa-solid fa-hand-holding-dollar" style="color: var(--accent); margin-right: 0.4rem;"></i>
-            <strong>Giving Designation:</strong> When submitting your funds through church giving, please select <strong>“2026 Church Banquet.”</strong> Get your outfits ready, invite your family and friends, and get excited for an unforgettable evening!
+            <strong>Giving Designation:</strong> When submitting your funds through church giving, please select <strong>“2026 Church Banquet.”</strong> Get your outfits ready, invite your family and friends, and get excited for an unforgettable evening of delicious Caribbean cuisine, fellowship, fun, and celebration!
           </p>
         </div>
       </div>
@@ -1061,17 +1336,6 @@
       <p class="section-subtitle">Mark your calendars for these upcoming outreach drives, worship services, and fellowships</p>
 
       <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-date">
-            <span class="month">Nov</span>
-            <span class="day">22</span>
-          </div>
-          <div class="timeline-body">
-            <h4>Men’s Ministry Caribbean Breakfast</h4>
-            <p>Tomorrow, Sunday, November 22 at 10:00 AM. All men are invited for a hearty Caribbean Breakfast and fellowship.</p>
-          </div>
-        </div>
-
         <div class="timeline-item">
           <div class="timeline-date">
             <span class="month">Dec</span>
