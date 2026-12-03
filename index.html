@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stroudsburg Seventh-day Adventist Church | Digital Bulletin</title>
+  <title>Stroudsburg Seventh-day Adventist Church | Midweek Edition</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -241,63 +241,179 @@
       margin-bottom: 1.75rem;
     }
 
-    /* Grid Layouts */
-    .grid-today {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
+    /* Bereavement / Pastoral Care Notice */
+    .bereavement-card {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #f8fafc;
+      border-radius: var(--radius-lg);
+      border-left: 5px solid var(--accent);
+      padding: 2.25rem;
+      margin-bottom: 2.25rem;
+      box-shadow: var(--shadow-md);
     }
 
-    .card-today {
-      background: var(--surface-alt);
-      border-radius: var(--radius-md);
-      padding: 1.5rem;
-      border: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-    }
-
-    .card-tag {
+    .bereavement-badge {
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+      gap: 0.45rem;
+      background: rgba(212, 163, 89, 0.18);
+      border: 1px solid rgba(212, 163, 89, 0.45);
+      color: var(--accent);
+      font-size: 0.78rem;
       font-weight: 700;
-      padding: 0.25rem 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.3rem 0.8rem;
       border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .bereavement-card h2 {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      color: #ffffff;
       margin-bottom: 0.85rem;
-      width: fit-content;
+      line-height: 1.25;
     }
 
-    .tag-blue {
-      background: #e2e8f0;
+    .bereavement-card p {
+      font-size: 1.02rem;
+      color: #cbd5e1;
+      line-height: 1.75;
+      margin-bottom: 1rem;
+    }
+
+    .bereavement-signoff {
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.96rem;
+      color: #f1f5f9;
+    }
+
+    .bereavement-signoff strong {
+      color: var(--accent);
+      display: block;
+      font-size: 1.05rem;
+    }
+
+    /* Article Content */
+    .article-content {
+      font-size: 1.02rem;
+      color: #334155;
+      line-height: 1.8;
+    }
+
+    .article-content p {
+      margin-bottom: 1.25rem;
+    }
+
+    .article-heading {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--primary-dark);
+      margin: 1.75rem 0 0.75rem;
+      font-weight: 700;
+    }
+
+    .principle-list {
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+
+    .principle-list li {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-sm);
+      padding: 1.1rem 1.35rem;
+      font-size: 0.97rem;
+      color: #334155;
+      line-height: 1.65;
+    }
+
+    .principle-list li strong {
       color: var(--primary-dark);
     }
 
-    .tag-gold {
-      background: #fef3c7;
-      color: #92400e;
+    .reflection-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      padding: 1.5rem;
+      border-radius: var(--radius-sm);
+      margin: 1.75rem 0;
     }
 
-    .tag-green {
-      background: #dcfce7;
-      color: #166534;
-    }
-
-    .card-today h3 {
-      font-size: 1.18rem;
+    .reflection-box h4 {
+      font-size: 1.05rem;
       color: var(--primary-dark);
-      margin-bottom: 0.55rem;
+      margin-bottom: 0.65rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
     }
 
-    .card-today p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      line-height: 1.6;
+    .reflection-box h4 i {
+      color: var(--accent);
+    }
+
+    /* Family Life Article Box */
+    .family-life-card {
+      background: var(--surface-alt);
+      border-radius: var(--radius-md);
+      border-left: 5px solid var(--accent);
+      padding: 1.75rem 2rem;
       margin-bottom: 0.5rem;
+    }
+
+    .family-life-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .family-life-card p {
+      font-size: 0.98rem;
+      color: #334155;
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+
+    .quote-box {
+      border-left: 4px solid var(--accent);
+      background: #ffffff;
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.25rem 0;
+      font-style: italic;
+      color: var(--primary-dark);
+    }
+
+    .challenge-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.25rem 1.5rem;
+      margin: 1.25rem 0;
+    }
+
+    .challenge-box h4 {
+      font-size: 1rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .challenge-box h4 i {
+      color: var(--accent);
     }
 
     /* Video / Ministry Spotlight Card */
@@ -319,6 +435,25 @@
       box-shadow: var(--shadow-md);
       border: 1px solid var(--border);
       background: #0f172a;
+    }
+
+    .card-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+      width: fit-content;
+    }
+
+    .tag-blue {
+      background: #e2e8f0;
+      color: var(--primary-dark);
     }
 
     /* Allergen Alert Box */
@@ -729,13 +864,12 @@
         <span>Stroudsburg SDA</span>
       </a>
       <ul class="nav-links">
-        <li><a href="#today">Today's Focus</a></li>
+        <li><a href="#pastoral-notice">Pastoral Notice</a></li>
+        <li><a href="#family-moment">Family Life Moment</a></li>
+        <li><a href="#liberty">Religious Liberty</a></li>
         <li><a href="#banquet">Year-End Banquet</a></li>
         <li><a href="#features">Event Flyers</a></li>
-        <li><a href="#ministry-video">Ministry Spotlight</a></li>
-        <li><a href="#rhythms">Weekly Rhythms</a></li>
         <li><a href="#upcoming">Upcoming</a></li>
-        <li><a href="#conference">PA Conference</a></li>
         <li>
           <a href="https://www.youtube.com/@StroudsburgSDAChurch/" target="_blank" rel="noopener" class="nav-btn-youtube">
             <i class="fa-brands fa-youtube"></i> Watch Live
@@ -749,13 +883,13 @@
   <header class="hero">
     <div class="hero-content">
       <div class="badge-date">
-        <i class="fa-regular fa-calendar"></i> Sabbath, November 28, 2026
+        <i class="fa-regular fa-calendar"></i> Thursday, December 3, 2026 &bull; Midweek Edition
       </div>
-      <h1>Stroudsburg Seventh-day Adventist Church</h1>
-      <p>Welcome to our house of worship. May your heart be renewed and your spirit strengthened by God’s grace and truth today.</p>
+      <h1>Midweek Announcements &amp; Reflections</h1>
+      <p>Uplifting one another in prayer, celebrating our diverse spiritual gifts in Christ, and standing faithfully in religious liberty.</p>
       <div class="hero-actions">
-        <a href="#today" class="btn btn-accent"><i class="fa-solid fa-bell"></i> Today's Announcements</a>
-        <a href="https://www.youtube.com/@StroudsburgSDAChurch/" target="_blank" rel="noopener" class="btn btn-outline-light"><i class="fa-brands fa-youtube"></i> Live Stream</a>
+        <a href="#pastoral-notice" class="btn btn-accent"><i class="fa-solid fa-hands-praying"></i> Pastoral Care &amp; Prayer</a>
+        <a href="#family-moment" class="btn btn-outline-light"><i class="fa-solid fa-heart"></i> Family Life Moment</a>
       </div>
     </div>
   </header>
@@ -763,37 +897,142 @@
   <!-- Main Content -->
   <main class="container">
 
-    <!-- Today at Stroudsburg -->
-    <section id="today" class="section-card">
+    <!-- Pastoral Bereavement Announcement -->
+    <section id="pastoral-notice" class="bereavement-card">
+      <div class="bereavement-badge">
+        <i class="fa-solid fa-dove"></i> Pastoral Care &amp; Prayer Request
+      </div>
+      <h2>In Loving Memory of Dell John-Williams</h2>
+      <p>
+        It is with heavy hearts that we announce the passing of <strong>Dell John-Williams</strong>. Dell was the dear sister of our own <strong>Cheryl John</strong>.
+      </p>
+      <p>
+        Kindly keep Sister Cheryl and her family in your prayers as we hold on to the hope of the resurrection in Christ.
+      </p>
+      <div class="bereavement-signoff">
+        In Christ,
+        <strong>Christian E. Ekoto</strong>
+        <span>Church Pastor</span>
+      </div>
+    </section>
+
+    <!-- Family Life Moment Spotlight -->
+    <section id="family-moment" class="section-card">
       <h2 class="section-title">
-        <i class="fa-solid fa-bullhorn"></i> Today at Stroudsburg
+        <i class="fa-solid fa-heart"></i> Family Life Moment | Stronger Together
       </h2>
-      <p class="section-subtitle">Announcements and ministry notices for Sabbath, November 28, 2026</p>
+      <p class="section-subtitle">Week 6: Different Gifts, One Body, One Mission!</p>
 
-      <div class="grid-today">
-        <!-- Pathfinder Blanket & Sleeping Bag Drive -->
-        <div class="card-today">
-          <div>
-            <span class="card-tag tag-green"><i class="fa-solid fa-campground"></i> Pathfinder Club Drive</span>
-            <h3>Blanket &amp; Sleeping Bag Drive</h3>
-            <p>Our Pathfinder Club is collecting new or slightly used blankets and sleeping bags. Your donations will benefit the homeless.</p>
-            <p style="font-size: 0.88rem; color: var(--text);">
-              <strong>Collection Period:</strong> Through <strong>December 31st</strong>. There will be a box in the lobby for your donations.
-            </p>
+      <div class="family-life-card">
+        <h3>Different Gifts, One Body, One Mission!</h3>
+        <p>
+          Have you ever wondered why God made us so different?
+        </p>
+        <p>
+          Some of us are natural leaders. Others are gifted encouragers. Some love being in the spotlight, while others faithfully serve behind the scenes. Some are planners, others are creative thinkers, and still others are wonderful at bringing people together.
+        </p>
+        <p style="font-weight: 600; color: var(--primary-dark);">
+          God didn’t create us to be identical. He created us to complement one another!
+        </p>
+        <p>
+          The same is true in our homes and in our church family. Too often, we become frustrated because someone doesn’t think, communicate, lead, or serve the way we do. But what if, instead of criticizing our differences, we began appreciating the strengths God has placed in each person?
+        </p>
+        <p>
+          Not everyone will do things your way, and that’s okay! Your way isn’t necessarily the only way, and someone else’s approach may bring something valuable that you haven’t considered. Our differences should be opportunities for collaboration, not causes for division.
+        </p>
+
+        <div class="challenge-box">
+          <h4><i class="fa-solid fa-hands-holding-heart"></i> This Week’s Family Life Challenge</h4>
+          <p style="margin-bottom: 0.65rem;">
+            Think of someone in your home or church family whose personality, abilities, or approach differs from yours.
+          </p>
+          <div class="quote-box" style="margin: 0.5rem 0 0.75rem;">
+            Instead of focusing on what they do differently, ask yourself: “What strength has God given this person that I may have overlooked or failed to appreciate?”
           </div>
+          <p style="margin-bottom: 0; font-size: 0.94rem; color: var(--text-muted);">
+            Then take a moment to acknowledge that strength. Offer a sincere compliment, express gratitude, or invite them to contribute their gifts.
+          </p>
         </div>
 
-        <!-- Pathfinder & Community Services Food Drive -->
-        <div class="card-today">
-          <div>
-            <span class="card-tag tag-gold"><i class="fa-solid fa-box-open"></i> Pathfinder &amp; Community Services</span>
-            <h3>Nonperishable Food Drive</h3>
-            <p>The Pathfinders are partnering with the Community Services Department to collect nonperishable food items and dried goods (canned goods, cereal, pasta, dried beans, rice, etc.).</p>
-            <p style="font-size: 0.88rem; color: var(--text);">
-              <strong>Collection Period:</strong> Runs through <strong>December 5th</strong>.
-            </p>
-          </div>
+        <div class="quote-box">
+          “Now you are the body of Christ, and each one of you is a part of it.”<br>
+          <span style="font-size: 0.9rem; font-weight: 600;">— 1 Corinthians 12:27 (NIV)</span>
         </div>
+
+        <p style="margin-bottom: 0.75rem;">
+          <strong>Remember:</strong> The hand cannot do the work of the foot, and the eye cannot replace the ear. Every part of the body has a purpose, and every person has value. Imagine what our homes, our church, and our communities could accomplish if we spent less time comparing and criticizing and more time encouraging, appreciating, and working together!
+        </p>
+        <p style="font-weight: 700; color: var(--primary-dark); margin-bottom: 0;">
+          Different gifts. Different personalities. One body. One mission. One God!<br>
+          <span style="font-size: 0.9rem; font-weight: 600; color: var(--accent-hover);">— Brought to you by the Family Life Ministries Department &bull; Stronger Together!</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Religious Liberty Spotlight -->
+    <section id="liberty" class="section-card">
+      <h2 class="section-title">
+        <i class="fa-solid fa-scale-balanced"></i> Religious Liberty in the Light of Prophecy
+      </h2>
+      <p class="section-subtitle">Who Will Guard the Conscience?</p>
+
+      <div class="article-content">
+        <p>On December 9, 2026, the United States Religious Liberty Commission is scheduled to meet to discuss its draft report on the condition and future of religious liberty in America. The commission was established to examine current threats to religious freedom and recommend ways to preserve it for future generations. The Seventh-day Adventist Church has already submitted comments urging the commission to protect both parts of the First Amendment: the free exercise of religion and the prohibition against government-established religion.</p>
+
+        <h3 class="article-heading">Why Should This Matter to Seventh-day Adventists?</h3>
+        <p>Religious liberty is more than the freedom to attend church, preach a sermon, or own a Bible. It is the God-given right of every person to worship or not to worship according to the dictates of conscience, without coercion from either church or government.</p>
+        <p>This freedom must apply to everyone. We cannot demand protection for Sabbathkeepers while denying the same principle to people whose beliefs differ from ours. If the government is permitted to suppress an unpopular faith today, it may eventually use that same power against faithful Christians tomorrow.</p>
+        <p>Jesus never forced anyone to follow Him. He invited people, taught them, reasoned with them, and allowed them to choose. When many disciples walked away, Jesus did not call upon the government to compel their return. He simply asked the Twelve, “Will ye also go away?” (John 6:67). Genuine worship requires freedom because love cannot be commanded by law.</p>
+
+        <h3 class="article-heading">The Warning of Prophecy</h3>
+        <p>Revelation 13 describes a time when religious influence and civil authority will unite to enforce worship. The central issue will not simply be whether people believe in God. The issue will be whether human authority has the right to command the conscience and prescribe how God must be worshipped.</p>
+        <p>The prophecy declares that the second beast will cause the inhabitants of the earth to worship the first beast and will eventually use economic pressure against those who refuse:</p>
+        <div class="quote-box">
+          “And that no man might buy or sell, save he that had the mark.”<br>
+          <span style="font-size: 0.9rem; font-weight: 600;">— Revelation 13:17, KJV</span>
+        </div>
+        <p>This does not mean that every religious proposal, government commission, or court decision fulfills Revelation 13. We must avoid alarmism and careless speculation. Nevertheless, current events should remind us that religious liberty can never be taken for granted. The prophetic danger arises whenever religious conviction seeks the power of the state to compel conformity.</p>
+        <p>Daniel 3 provides an earlier example. Nebuchadnezzar did not merely build an image; he used governmental authority to command worship. Shadrach, Meshach, and Abednego respected the king, but they refused to surrender their consciences. Their response was calm, respectful, and unwavering: God was able to deliver them, but even if He did not, they would not worship the image.</p>
+        <p>The final conflict will require that same settled faith.</p>
+
+        <h3 class="article-heading">Two Dangers to Avoid</h3>
+        <p>Religious liberty faces danger from two opposite directions.</p>
+        <ul class="principle-list">
+          <li>
+            <strong>Government hostility toward religion:</strong> When believers are punished, excluded, or denied reasonable accommodation because of their faith. Sabbathkeepers may encounter this in employment, education, licensing, examinations, or other public responsibilities.
+          </li>
+          <li>
+            <strong>Government promotion or enforcement of religion:</strong> When political power favors a particular faith, doctrine, or form of worship. Something may sound Christian and still violate Christ’s method if it depends upon government coercion.
+          </li>
+        </ul>
+        <p>The state should protect people in the exercise of faith, but it should not determine religious truth or enforce religious observance. The church must persuade through Scripture, love, service, and the power of the Holy Spirit—not through legislation.</p>
+
+        <h3 class="article-heading">What Should the Church Do?</h3>
+        <ul class="principle-list">
+          <li>
+            <strong>First, we must remain informed.</strong> Religious-liberty issues should not concern us only when our own Sabbath rights are threatened.
+          </li>
+          <li>
+            <strong>Second, we must defend freedom of conscience for everyone.</strong> Our support for liberty demonstrates that our concern is based on principle, not merely self-interest.
+          </li>
+          <li>
+            <strong>Third, we must build respectful relationships</strong> with public officials, employers, educators, and community leaders before a crisis develops.
+          </li>
+          <li>
+            <strong>Finally, we must prepare spiritually.</strong> Laws may protect us for a time, but legislation cannot give us the courage required to stand alone. That courage comes from knowing God personally and choosing obedience in the smaller tests of daily life.
+          </li>
+        </ul>
+
+        <p>The doors of religious freedom remain open, but prophecy tells us they will not remain open forever. This is not a time for fear or political hostility. It is a time to proclaim the gospel, defend the conscience, serve our neighbors, and stand firmly for the principle declared by the apostles:</p>
+
+        <div class="quote-box">
+          “We ought to obey God rather than men.”<br>
+          <span style="font-size: 0.9rem; font-weight: 600;">— Acts 5:29, KJV</span>
+        </div>
+
+        <p style="font-weight: 700; color: var(--primary-dark); margin-bottom: 0;">
+          Religious liberty is not merely a constitutional privilege. It is a sacred trust, and while we still possess it, we must faithfully use it to advance God’s kingdom through love rather than force.
+        </p>
       </div>
     </section>
 
@@ -803,7 +1042,7 @@
         <span class="banquet-badge"><i class="fa-solid fa-champagne-glasses"></i> Save the Date — December 19, 2026</span>
         <h2>2026 End of Year <span>Banquet</span></h2>
         <p>
-          The committee is planning a wonderful evening of food, fellowship, fun, and celebration for the entire family! A sign-up sheet will be placed on the church bulletin board. Please add your name to indicate your intention to attend and begin submitting your payments.
+          The committee is planning a wonderful evening of food, fellowship, fun, and celebration for the entire family! A sign-up sheet is posted on the church bulletin board. Please add your name to indicate your intention to attend and begin submitting your payments.
         </p>
         
         <div class="banquet-meta-grid">
