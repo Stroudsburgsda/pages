@@ -292,11 +292,6 @@
       color: #92400e;
     }
 
-    .tag-amber {
-      background: #fef3c7;
-      color: #92400e;
-    }
-
     .tag-green {
       background: #dcfce7;
       color: #166534;
@@ -405,6 +400,35 @@
       border: 2px solid rgba(255, 255, 255, 0.15);
     }
 
+    /* Article Content */
+    .article-content {
+      font-size: 1.02rem;
+      color: #334155;
+      line-height: 1.8;
+    }
+
+    .article-content p {
+      margin-bottom: 1.25rem;
+    }
+
+    .article-heading {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--primary-dark);
+      margin: 1.75rem 0 0.75rem;
+      font-weight: 700;
+    }
+
+    .quote-box-alt {
+      border-left: 4px solid var(--accent);
+      background: var(--surface-alt);
+      padding: 1.25rem 1.5rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.25rem 0;
+      font-style: italic;
+      color: var(--primary-dark);
+    }
+
     /* Flyers Grid */
     .flyer-grid {
       display: grid;
@@ -511,27 +535,6 @@
       gap: 0.45rem;
       margin-bottom: 0.35rem;
       font-size: 0.98rem;
-    }
-
-    /* Video / Ministry Spotlight Card */
-    .ministry-spotlight {
-      background: var(--surface-alt);
-      border-radius: var(--radius-md);
-      border-left: 5px solid var(--primary);
-      padding: 1.75rem;
-      display: grid;
-      grid-template-columns: 1fr 1.25fr;
-      gap: 2rem;
-      align-items: center;
-    }
-
-    .video-embed-wrap {
-      width: 100%;
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      box-shadow: var(--shadow-md);
-      border: 1px solid var(--border);
-      background: #0f172a;
     }
 
     /* Rhythms Grid */
@@ -723,8 +726,7 @@
     }
 
     @media (max-width: 860px) {
-      .banquet-banner,
-      .ministry-spotlight {
+      .banquet-banner {
         grid-template-columns: 1fr;
       }
       .banquet-img {
@@ -751,9 +753,9 @@
       </a>
       <ul class="nav-links">
         <li><a href="#today">Today's Focus</a></li>
-        <li><a href="#banquet">Year-End Banquet</a></li>
+        <li><a href="#banquet">Banquet Tonight</a></li>
         <li><a href="#features">Event Flyers</a></li>
-        <li><a href="#ministry-video">Ministry Spotlight</a></li>
+        <li><a href="#liberty">Religious Liberty</a></li>
         <li><a href="#rhythms">Quick Links</a></li>
         <li><a href="#upcoming">Upcoming</a></li>
         <li><a href="#conference">PA Conference</a></li>
@@ -770,13 +772,13 @@
   <header class="hero">
     <div class="hero-content">
       <div class="badge-date">
-        <i class="fa-regular fa-calendar"></i> Sabbath, December 12, 2026
+        <i class="fa-regular fa-calendar"></i> Sabbath, December 19, 2026
       </div>
       <h1>Stroudsburg Seventh-day Adventist Church</h1>
       <p>Welcome to our house of worship. May your heart be renewed and your spirit strengthened by God’s grace and truth today.</p>
       <div class="hero-actions">
         <a href="#today" class="btn btn-accent"><i class="fa-solid fa-bell"></i> Today's Announcements</a>
-        <a href="https://www.stroudsburgsda.org/communitylunch" target="_blank" rel="noopener" class="btn btn-outline-light"><i class="fa-solid fa-utensils"></i> Christmas Lunch RSVP</a>
+        <a href="https://www.youtube.com/@StroudsburgSDAChurch/" target="_blank" rel="noopener" class="btn btn-outline-light"><i class="fa-brands fa-youtube"></i> Live Stream</a>
       </div>
     </div>
   </header>
@@ -789,9 +791,30 @@
       <h2 class="section-title">
         <i class="fa-solid fa-bullhorn"></i> Today at Stroudsburg
       </h2>
-      <p class="section-subtitle">Announcements and ministry notices for Sabbath, December 12, 2026</p>
+      <p class="section-subtitle">Announcements and ministry notices for Sabbath, December 19, 2026</p>
 
       <div class="grid-today">
+        <!-- No AYS Today -->
+        <div class="card-today">
+          <div>
+            <span class="card-tag tag-rose"><i class="fa-solid fa-circle-info"></i> Service Notice</span>
+            <h3>No AYS Today</h3>
+            <p>Please note that there will be <strong>no AYS today</strong> as we prepare for this evening’s End of Year Banquet.</p>
+          </div>
+        </div>
+
+        <!-- End of Year Banquet Tonight -->
+        <div class="card-today">
+          <div>
+            <span class="card-tag tag-gold"><i class="fa-solid fa-champagne-glasses"></i> Tonight — 7:00 PM</span>
+            <h3>End of Year Banquet</h3>
+            <p>All roads lead to <strong>The Poconos Club in East Stroudsburg</strong> for our end-of-year banquet <strong>today at 7:00 PM</strong>. The Family Life Department has been working hard behind the scenes to plan a wonderful evening. See you there!</p>
+            <p style="font-size: 0.88rem; color: var(--text);">
+              If you have yet to finalize your payment, please see <strong>Bro. Eric Williams</strong> or <strong>Dr. Ranelli Williams</strong> to do so today.
+            </p>
+          </div>
+        </div>
+
         <!-- Pathfinder Club Drive -->
         <div class="card-today">
           <div>
@@ -803,34 +826,22 @@
             </p>
           </div>
         </div>
-
-        <!-- Banquet Payment Reminder -->
-        <div class="card-today">
-          <div>
-            <span class="card-tag tag-gold"><i class="fa-solid fa-champagne-glasses"></i> Next Sabbath — Dec 19</span>
-            <h3>End of Year Banquet Final Payments</h3>
-            <p>Our End of Year Banquet is <strong>next week, Saturday, December 19, from 7:00 PM to 11:00 PM</strong> at The Poconos Club, East Stroudsburg, PA.</p>
-            <p style="font-size: 0.88rem; color: var(--text);">
-              Please see <strong>Dr. Ranelli Williams</strong> or <strong>Bro. Eric Williams</strong> to finalize your payments, or select <strong>“2026 Church Banquet”</strong> when submitting online giving.
-            </p>
-          </div>
-        </div>
       </div>
     </section>
 
     <!-- Year-End Banquet Spotlight Banner -->
     <section id="banquet" class="banquet-banner">
       <div>
-        <span class="banquet-badge"><i class="fa-solid fa-champagne-glasses"></i> Next Week — December 19, 2026</span>
+        <span class="banquet-badge"><i class="fa-solid fa-champagne-glasses"></i> Tonight! — December 19, 2026</span>
         <h2>2026 End of Year <span>Banquet</span></h2>
         <p>
-          Our End of Year Banquet will be held next week, December 19, from 7:00 PM to 11:00 PM at The Poconos Club, East Stroudsburg, PA. Get your outfits ready and get excited for an unforgettable evening of delicious Caribbean cuisine, fellowship, fun, and celebration!
+          All roads lead to The Poconos Club in East Stroudsburg for our end-of-year banquet today at 7:00 PM! The Family Life Department has been working hard behind the scenes to plan a wonderful evening. See you there!
         </p>
         
         <div class="banquet-meta-grid">
           <div class="banquet-meta-item">
             <i class="fa-regular fa-calendar-check"></i>
-            <span><strong>Saturday, Dec 19, 2026</strong></span>
+            <span><strong>Today — Saturday, Dec 19, 2026</strong></span>
           </div>
           <div class="banquet-meta-item">
             <i class="fa-regular fa-clock"></i>
@@ -849,7 +860,7 @@
         <div style="background: rgba(255, 255, 255, 0.08); padding: 1rem 1.25rem; border-radius: var(--radius-sm); border: 1px dashed rgba(255,255,255,0.25);">
           <p style="font-size: 0.92rem; color: #f1f5f9; margin-bottom: 0;">
             <i class="fa-solid fa-hand-holding-dollar" style="color: var(--accent); margin-right: 0.4rem;"></i>
-            <strong>Finalize Your Payment:</strong> Please see <strong>Dr. Ranelli Williams</strong> or <strong>Bro. Eric Williams</strong> to finalize your payments. If you are making a payment through online giving, please select <strong>“2026 Church Banquet.”</strong>
+            <strong>Finalize Your Payment Today:</strong> If you have yet to finalize your payment, please see <strong>Bro. Eric Williams</strong> or <strong>Dr. Ranelli Williams</strong> to do so today. If paying online, select <strong>“2026 Church Banquet.”</strong>
           </p>
         </div>
       </div>
@@ -868,9 +879,30 @@
       <h2 class="section-title">
         <i class="fa-solid fa-images"></i> Event Flyers &amp; Community Outreach
       </h2>
-      <p class="section-subtitle">Details and flyers for community drives, banquets, and upcoming retreats</p>
+      <p class="section-subtitle">Details and flyers for upcoming socials, community drives, and retreats</p>
 
       <div class="flyer-grid">
+        <!-- AY End-of-Year Social Flyer -->
+        <div class="flyer-card">
+          <div class="flyer-img-wrap">
+            <img 
+              src="https://stroudsburgsdachurch.org/wp-content/uploads/2026/12/End-Of-Year-Social-Flyer.jpg" 
+              alt="AY Department End-of-Year Social Flyer" 
+              class="flyer-img"
+            />
+          </div>
+          <div class="flyer-body">
+            <span class="flyer-tag" style="background: #e0e7ff; color: #3730a3;">AY Department</span>
+            <h3>End-of-Year Social</h3>
+            <p>The AY Department invites all our youth and the young at heart to join us <strong>next Sabbath, December 26th, immediately following the AY service</strong>! Come out and enjoy a night of fun, food, games, laughter, and fellowship as we celebrate the blessings of this past year and create lasting memories together. Bring your friends and family!</p>
+            <ul class="meta-list">
+              <li><i class="fa-regular fa-calendar-check"></i> <strong>Saturday, December 26, 2026</strong></li>
+              <li><i class="fa-regular fa-clock"></i> <strong>Immediately following AY Service</strong></li>
+              <li><i class="fa-solid fa-gamepad"></i> Fun, Food, Games, Laughter &amp; Fellowship</li>
+            </ul>
+          </div>
+        </div>
+
         <!-- Pathfinder Blanket Drive Flyer -->
         <div class="flyer-card">
           <div class="flyer-img-wrap">
@@ -886,29 +918,6 @@
             <p>Help our Pathfinder Club bless neighbors in need this winter by donating new or slightly used blankets and sleeping bags.</p>
             <ul class="meta-list">
               <li><i class="fa-solid fa-bed"></i> <strong>Collection Period:</strong> Through December 31st (Lobby collection box)</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- End of Year Banquet Flyer -->
-        <div class="flyer-card">
-          <div class="flyer-img-wrap">
-            <img 
-              src="https://stroudsburgsdachurch.org/wp-content/uploads/2026/11/B6963362-0828-45F1-B56F-F9CE05F25E74.png" 
-              alt="2026 End of Year Banquet Flyer" 
-              class="flyer-img"
-            />
-          </div>
-          <div class="flyer-body">
-            <span class="flyer-tag" style="background: #fef3c7; color: #92400e;">Family Life Ministry</span>
-            <h3>2026 End of Year Banquet</h3>
-            <p>An unforgettable evening of delicious Caribbean cuisine, fellowship, fun, and celebration for the entire family.</p>
-            <ul class="meta-list">
-              <li><i class="fa-regular fa-calendar-check"></i> <strong>Saturday, December 19, 2026</strong></li>
-              <li><i class="fa-regular fa-clock"></i> <strong>7:00 PM – 11:00 PM</strong></li>
-              <li><i class="fa-solid fa-location-dot"></i> <strong>The Poconos Club, East Stroudsburg, PA</strong></li>
-              <li><i class="fa-solid fa-user-check"></i> See <strong>Dr. Ranelli Williams</strong> or <strong>Bro. Eric Williams</strong> to finalize payments</li>
-              <li><i class="fa-solid fa-hand-holding-dollar"></i> Select <strong>“2026 Church Banquet”</strong> in online giving</li>
             </ul>
           </div>
         </div>
@@ -966,35 +975,58 @@
       </div>
     </section>
 
-    <!-- Christian Record Services for the Blind Video Highlight -->
-    <section id="ministry-video" class="section-card">
+    <!-- Religious Liberty Feature Article -->
+    <section id="liberty" class="section-card">
       <h2 class="section-title">
-        <i class="fa-solid fa-hands-holding-circle"></i> Ministry Spotlight: Christian Record Services for the Blind
+        <i class="fa-solid fa-scale-balanced"></i> The Ten Commandments: Written on the Heart or Posted by the State?
       </h2>
-      <p class="section-subtitle">Supporting accessible spiritual resources, Braille literature, and community engagement initiatives</p>
+      <p class="section-subtitle">Religious Liberty Reflection &mdash; December 2026</p>
 
-      <div class="ministry-spotlight">
-        <div>
-          <span class="card-tag tag-blue"><i class="fa-solid fa-eye"></i> NAD Ministry Highlight</span>
-          <h3 style="font-family: var(--font-serif); font-size: 1.45rem; color: var(--primary-dark); margin-bottom: 0.75rem;">
-            Community Engagement Volunteers &mdash; First Response Initiative
-          </h3>
-          <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1rem; line-height: 1.65;">
-            Christian Record Services for the Blind provides free Christian publications, Bible study guides, Braille books, large-print materials, audio downloads, and National Camps for Blind Children across North America.
-          </p>
-          <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.25rem; line-height: 1.65;">
-            Watch this special feature highlighting how volunteers and local churches connect with and serve individuals who are blind or visually impaired.
-          </p>
-          <a href="https://christianrecord.org" target="_blank" rel="noopener" class="link-action">
-            Learn more at christianrecord.org <i class="fa-solid fa-arrow-right"></i>
-          </a>
+      <div class="article-content">
+        <div class="quote-box-alt">
+          “I will put my law in their inward parts, and write it in their hearts.”<br>
+          <span style="font-size: 0.9rem; font-weight: 600;">— Jeremiah 31:33, KJV</span>
         </div>
 
-        <div class="video-embed-wrap">
-          <div style="padding:56.25% 0 0 0;position:relative;">
-            <iframe src="https://player.vimeo.com/video/1246432947?autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="Community Engagement Volunteers - First Response Initiative"></iframe>
-          </div>
+        <p>On December 14, 2026, the United States Supreme Court declined to hear challenges to laws requiring the Ten Commandments to be displayed in public-school classrooms in Texas and Louisiana. Because the Court declined the cases without a written explanation, it did not establish a new nationwide precedent or fully resolve the constitutional questions. However, the lower-court decisions remain in place, allowing the classroom-display laws to continue in those states.</p>
+        <p>For many Christians, the idea of displaying the Ten Commandments may appear to be a victory for God and morality. At a time when society increasingly rejects biblical values, should we not welcome any effort to place God’s law before the public?</p>
+        <p>As Seventh-day Adventists, however, we must examine this issue more deeply. We love and uphold the Ten Commandments, including the fourth commandment, which calls us to remember the seventh-day Sabbath. Yet the question is not whether God’s law is good. The question is whether civil government should decide how religious teachings are presented to children in public schools.</p>
+
+        <h3 class="article-heading">Which Version Will the Government Choose?</h3>
+        <p>Different religious traditions do not divide and number the Ten Commandments in precisely the same way. Jewish, Catholic, Lutheran, and other Protestant traditions use somewhat different arrangements. Many government-required displays also use shortened versions of the commandments.</p>
+        <p>This raises important questions: Which version will the state select? Which religious tradition will its wording reflect? Will the Sabbath commandment be quoted in full, including the words, “the seventh day is the sabbath of the Lord thy God”? Or will it be abbreviated until its meaning is weakened?</p>
+        <p>Once government assumes responsibility for presenting religious truth, it also assumes the power to select, shorten, interpret, or eventually redefine that truth.</p>
+
+        <h3 class="article-heading">God Wants More Than a Display</h3>
+        <p>The Ten Commandments were never intended merely to decorate a wall. God desires His law to be understood, loved, and written upon the heart.</p>
+        <p>A framed copy of the commandments cannot produce obedience. It cannot change a selfish heart, reconcile a broken family, or lead a sinner to repentance. Only the Holy Spirit can accomplish that work.</p>
+        <div class="quote-box-alt">
+          Jesus said: “If ye love me, keep my commandments.”<br>
+          <span style="font-size: 0.9rem; font-weight: 600;">— John 14:15, KJV</span>
         </div>
+        <p>Christ connected obedience with love—not with political pressure. True obedience arises from a heart transformed by grace. When the state presents religion through legal mandate, it may create outward recognition, but it cannot create faith.</p>
+        <p>We should also remember that displaying the commandments is not the same as keeping them. A nation may place “Thou shalt not kill” upon classroom walls while violence fills its communities. It may display “Thou shalt not steal” while dishonesty flourishes. It may post the Sabbath commandment while continuing to disregard the seventh day that God blessed and sanctified.</p>
+        <p>God is not looking merely for public symbols. He is looking for a people who live His law.</p>
+
+        <h3 class="article-heading">Separation Is Not Hostility Toward God</h3>
+        <p>Some Christians view the separation of church and state as an attempt to remove God from public life. Historically, however, Seventh-day Adventists have defended that separation because it protects the church from government control and protects individuals from religious coercion.</p>
+        <p>The North American Division recently reaffirmed that Adventists support meaningful church-state separation not because we are hostile toward religion, but because faith flourishes best when it remains free from government control. Our own history includes Sabbathkeeping Adventists who were prosecuted under Sunday laws supported by religious majorities.</p>
+        <p>Those Sunday laws were often defended as efforts to preserve Christianity and public morality. Yet when religious belief received the power of civil enforcement, Sabbathkeepers suffered.</p>
+        <p>That history should make us cautious. A government powerful enough to promote a religious practice we favor today may later enforce one that violates our conscience.</p>
+
+        <h3 class="article-heading">The Prophetic Warning</h3>
+        <p>Revelation 13 warns of a time when religious authority will unite with civil power to compel worship. The final crisis does not begin with government attacking all religion. It develops when government supports a particular form of religion and eventually uses its power to enforce conformity.</p>
+        <p>This does not mean that every Ten Commandments display fulfills Revelation 13. We should not make reckless prophetic claims. Nevertheless, the underlying principle deserves careful attention: God never authorized the state to compel worship or manage the conscience.</p>
+        <p>Our mission is not to place God’s law upon walls through political authority. Our mission is to proclaim the everlasting gospel so that, through the Holy Spirit, God may write His law upon human hearts.</p>
+
+        <h3 class="article-heading">Our Responsibility</h3>
+        <p>We should teach the Ten Commandments faithfully in our homes, churches, Sabbath Schools, and Bible studies. We should explain that salvation is by grace through faith, while obedience is the fruit of a loving relationship with Christ. Most importantly, we should live the commandments so consistently that others see the character of Jesus in us.</p>
+        <p>The greatest testimony is not a religious poster required by law. It is a transformed believer who refuses to steal, lie, hate, covet, or dishonor God and who lovingly remembers the Sabbath day to keep it holy.</p>
+        <p>Let the church proclaim God’s truth with courage. Let parents teach their children diligently. Let believers demonstrate the beauty of obedience. But let government remain neutral in matters of faith, protecting every person’s freedom to accept or reject religious teachings according to conscience.</p>
+        <p style="font-weight: 700; color: var(--primary-dark); margin-bottom: 0;">
+          The Ten Commandments certainly belong in our society, but God’s chosen place for them is deeper than a classroom wall.<br>
+          He wants to write them upon the heart.
+        </p>
       </div>
     </section>
 
@@ -1061,7 +1093,7 @@
       <h2 class="section-title">
         <i class="fa-solid fa-calendar-check"></i> Upcoming Events
       </h2>
-      <p class="section-subtitle">Mark your calendars for these upcoming outreach drives, worship services, and fellowships</p>
+      <p class="section-subtitle">Mark your calendars for these upcoming outreach drives, worship services, retreats, and fellowships</p>
 
       <div class="timeline">
         <div class="timeline-item">
@@ -1070,8 +1102,8 @@
             <span class="day">19</span>
           </div>
           <div class="timeline-body">
-            <h4>End of Year Banquet</h4>
-            <p><strong>Saturday, December 19, 2026 (7:00 PM – 11:00 PM) at The Poconos Club, East Stroudsburg, PA.</strong> Enjoy delicious Caribbean cuisine, fellowship, fun, and celebration. See <strong>Dr. Ranelli Williams</strong> or <strong>Bro. Eric Williams</strong> to finalize your payments, or select “2026 Church Banquet” in online giving.</p>
+            <h4>2026 End of Year Banquet (Tonight!)</h4>
+            <p><strong>Saturday, December 19, 2026 at 7:00 PM at The Poconos Club, East Stroudsburg, PA.</strong> See <strong>Bro. Eric Williams</strong> or <strong>Dr. Ranelli Williams</strong> today if you still need to finalize your payment.</p>
           </div>
         </div>
 
@@ -1083,6 +1115,17 @@
           <div class="timeline-body">
             <h4>Christmas Day Community Lunch</h4>
             <p><strong>Friday, December 25, 2026.</strong> Serving a warm Christmas Day meal and sharing fellowship with our local community. Register online at <a href="https://www.stroudsburgsda.org/communitylunch" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 700;">www.stroudsburgsda.org/communitylunch</a>.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">
+            <span class="month">Dec</span>
+            <span class="day">26</span>
+          </div>
+          <div class="timeline-body">
+            <h4>AY Department End-of-Year Social</h4>
+            <p><strong>Next Sabbath, December 26, 2026, immediately following the AY service.</strong> Open to all youth and the young at heart for a night of fun, food, games, laughter, and fellowship as we celebrate God’s blessings this past year.</p>
           </div>
         </div>
 
@@ -1104,7 +1147,18 @@
           </div>
           <div class="timeline-body">
             <h4>Stroudsburg Gems Adventurer Club Resumes</h4>
-            <p><strong>Saturday, January 16, 2027 (4:00 – 5:30 PM).</strong> Adventurer Club meetings resume following the holiday break (no meeting on December 19th).</p>
+            <p><strong>Saturday, January 16, 2027 (4:00 – 5:30 PM).</strong> Adventurer Club meetings resume following the holiday break.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">
+            <span class="month">Feb</span>
+            <span class="day">27</span>
+          </div>
+          <div class="timeline-body">
+            <h4>PA Conference One-Day Marriage Retreat</h4>
+            <p><strong>Saturday, February 27, 2027 (10:00 AM – 5:00 PM) at the Hershey Country Club.</strong> Theme: <em>The Marriage Tune-Up: Keep the Spark. Enjoy the Ride.</em> Featuring Steven and Tamara Conway. Register at <a href="https://www.paconference.org/events" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 700;">www.paconference.org/events</a>.</p>
           </div>
         </div>
 
@@ -1126,10 +1180,20 @@
       <h2 class="section-title">
         <i class="fa-solid fa-mountain-sun"></i> Pennsylvania Conference Announcements
       </h2>
-      <p class="section-subtitle">Conference-wide ministry opportunities, initiatives, and training events</p>
+      <p class="section-subtitle">Conference-wide ministry opportunities, retreats, and training events</p>
+
+      <!-- One-Day Marriage Retreat -->
+      <div class="conference-box" style="border-left: 4px solid var(--accent);">
+        <h4><i class="fa-solid fa-heart"></i> PA Conference One-Day Marriage Retreat</h4>
+        <p>
+          <strong>Saturday, February 27, 2027 (10:00 AM – 5:00 PM) at the Hershey Country Club.</strong><br>
+          Theme: <em>The Marriage Tune-Up: Keep the Spark. Enjoy the Ride.</em> Featuring <strong>Steven and Tamara Conway</strong>.
+        </p>
+        <a href="https://www.paconference.org/events" target="_blank" rel="noopener">Register and secure your spot at www.paconference.org/events &rarr;</a>
+      </div>
 
       <!-- OneVoice27 -->
-      <div class="conference-box" style="border-left: 4px solid var(--accent);">
+      <div class="conference-box">
         <h4><i class="fa-solid fa-book-bible"></i> OneVoice27: Journey Through The Desire of Ages</h4>
         <p>
           The Pennsylvania Conference is excited to join OneVoice27, a worldwide Seventh-day Adventist Church initiative inviting members to know Jesus more deeply and share His love ahead of a global digital harvest in September 2027. Members are invited to journey through <em>The Desire of Ages</em> and the Gospels using a special reading journal with daily Scripture readings. Pick up your free gift journal from the pastor!
@@ -1200,6 +1264,5 @@
     </div>
   </footer>
 
-  <script src="https://player.vimeo.com/api/player.js"></script>
 </body>
 </html>
