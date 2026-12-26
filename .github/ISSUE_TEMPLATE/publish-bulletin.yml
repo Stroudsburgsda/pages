@@ -1,0 +1,50 @@
+name: Publish Weekly Bulletin
+description: Paste the weekly Sabbath or Midweek announcements to update and publish the live church website.
+title: "[Bulletin] "
+labels: ["publish-bulletin"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit this issue to automatically regenerate `index.html` using the Stroudsburg SDA template and push it to the live site.
+
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Bulletin Edition
+      description: Select which edition you are publishing.
+      options:
+        - Sabbath Bulletin
+        - Midweek Edition
+    validations:
+      required: true
+
+  - type: input
+    id: date_label
+    attributes:
+      label: Display Date
+      description: Example: "Sabbath, December 26, 2026" or "Wednesday, December 30, 2026"
+      placeholder: Sabbath, December 26, 2026
+    validations:
+      required: true
+
+  - type: textarea
+    id: announcements
+    attributes:
+      label: Raw Announcements
+      description: Paste the full announcement text, articles, Midweek Momentum, Family Life Moment, or Religious Liberty piece.
+      placeholder: |
+        Announcements...
+    validations:
+      required: true
+
+  - type: textarea
+    id: flyers_and_notes
+    attributes:
+      label: Flyer URLs & Special Instructions (Optional)
+      description: Include any new flyer image URLs, registration links to add/remove, or specific edits (e.g., "Remove Christmas lunch link", "Add allergen notice").
+      placeholder: |
+        - AY Flyer: https://stroudsburgsdachurch.org/wp-content/uploads/...
+        - Remove expired event X
+    validations:
+      required: false
