@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stroudsburg Seventh-day Adventist Church | Midweek Edition</title>
+  <title>Stroudsburg Seventh-day Adventist Church | Digital Bulletin</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -251,143 +251,73 @@
       margin-bottom: 1.75rem;
     }
 
-    /* Hospitality Thank You Banner */
-    .hospitality-banner {
-      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
-      color: #ffffff;
-      border-radius: var(--radius-lg);
-      padding: 2.5rem;
-      margin-bottom: 2.25rem;
-      box-shadow: var(--shadow-lg);
-      border-top: 5px solid var(--accent);
+    /* Grid Layouts */
+    .grid-today {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
     }
 
-    .hospitality-badge {
+    .card-today {
+      background: var(--surface-alt);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .card-tag {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      background: rgba(212, 163, 89, 0.2);
-      border: 1px solid var(--accent);
-      color: var(--accent);
-      font-size: 0.82rem;
-      font-weight: 700;
+      gap: 0.4rem;
+      font-size: 0.75rem;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 0.3rem 0.85rem;
-      border-radius: 999px;
-      margin-bottom: 1rem;
-    }
-
-    .hospitality-banner h2 {
-      font-family: var(--font-serif);
-      font-size: 2.05rem;
-      line-height: 1.25;
-      color: #ffffff;
-      margin-bottom: 1rem;
-    }
-
-    .hospitality-banner h2 span {
-      color: var(--accent);
-      font-style: italic;
-    }
-
-    .hospitality-banner p {
-      font-size: 1.01rem;
-      color: #e2e8f0;
-      line-height: 1.75;
-      margin-bottom: 1rem;
-    }
-
-    .hospitality-scripture {
-      background: rgba(255, 255, 255, 0.08);
-      border-left: 4px solid var(--accent);
-      padding: 1.1rem 1.4rem;
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      margin: 1.35rem 0 1rem;
-      font-style: italic;
-      color: #f8fafc;
-      font-size: 1rem;
-    }
-
-    .hospitality-signoff {
-      margin-top: 1.25rem;
-      padding-top: 1rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      font-size: 0.96rem;
-      color: #f1f5f9;
-    }
-
-    .hospitality-signoff strong {
-      color: var(--accent);
-    }
-
-    /* Article Content */
-    .article-content {
-      font-size: 1.02rem;
-      color: #334155;
-      line-height: 1.8;
-    }
-
-    .article-content p {
-      margin-bottom: 1.25rem;
-    }
-
-    .article-heading {
-      font-family: var(--font-serif);
-      font-size: 1.35rem;
-      color: var(--primary-dark);
-      margin: 1.75rem 0 0.75rem;
+      letter-spacing: 0.06em;
       font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+      width: fit-content;
     }
 
-    .lesson-meta-bar {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
+    .tag-blue {
+      background: #e2e8f0;
+      color: var(--primary-dark);
+    }
+
+    .tag-indigo {
+      background: #e0e7ff;
+      color: #3730a3;
+    }
+
+    .tag-gold {
       background: #fef3c7;
       color: #92400e;
-      font-size: 0.85rem;
-      font-weight: 700;
-      padding: 0.35rem 0.85rem;
-      border-radius: 999px;
-      margin-bottom: 1.25rem;
     }
 
-    .quote-box-alt {
-      border-left: 4px solid var(--accent);
-      background: var(--surface-alt);
-      padding: 1.25rem 1.5rem;
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      margin: 1.25rem 0;
-      font-style: italic;
+    .tag-green {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .tag-rose {
+      background: #ffe4e6;
+      color: #9f1239;
+    }
+
+    .card-today h3 {
+      font-size: 1.18rem;
       color: var(--primary-dark);
+      margin-bottom: 0.55rem;
     }
 
-    .takeaway-box {
-      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
-      color: #ffffff;
-      padding: 1.5rem 1.75rem;
-      border-radius: var(--radius-md);
-      border-left: 5px solid var(--accent);
-      margin: 1.75rem 0 1.25rem;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .takeaway-box h4 {
-      font-family: var(--font-serif);
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-bottom: 0.45rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .takeaway-box p {
-      color: #f8fafc;
-      margin-bottom: 0;
-      font-size: 1rem;
-      line-height: 1.65;
+    .card-today p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 0.5rem;
     }
 
     /* Flyers Grid */
@@ -474,6 +404,28 @@
     .meta-list li i {
       color: var(--accent);
       width: 16px;
+    }
+
+    /* Allergen Alert Box */
+    .allergen-alert {
+      background: #fffbeb;
+      border: 1px solid #f59e0b;
+      border-left: 4px solid #d97706;
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.25rem;
+      margin-top: 1.5rem;
+      font-size: 0.92rem;
+      color: #78350f;
+      line-height: 1.6;
+    }
+
+    .allergen-alert strong {
+      color: #92400e;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 0.35rem;
+      font-size: 0.98rem;
     }
 
     /* Rhythms Grid */
@@ -684,12 +636,11 @@
         <span>Stroudsburg SDA</span>
       </a>
       <ul class="nav-links">
-        <li><a href="#hospitality">Hospitality Thanks</a></li>
-        <li><a href="#momentum">Midweek Momentum</a></li>
-        <li><a href="#liberty">Religious Liberty</a></li>
+        <li><a href="#today">Today's Focus</a></li>
         <li><a href="#features">Event Flyers</a></li>
-        <li><a href="#rhythms">Quick Links</a></li>
+        <li><a href="#rhythms">Weekly Rhythms</a></li>
         <li><a href="#upcoming">Upcoming</a></li>
+        <li><a href="#conference">PA Conference</a></li>
         <li>
           <a href="https://www.youtube.com/@StroudsburgSDAChurch/" target="_blank" rel="noopener" class="nav-btn-youtube">
             <i class="fa-brands fa-youtube"></i> Watch Live
@@ -703,13 +654,13 @@
   <header class="hero">
     <div class="hero-content">
       <div class="badge-date">
-        <i class="fa-regular fa-calendar"></i> Wednesday, December 23, 2026 &bull; Midweek Edition
+        <i class="fa-regular fa-calendar"></i> Sabbath, December 26, 2026
       </div>
-      <h1>Midweek Announcements &amp; Reflections</h1>
-      <p>Celebrating a year of faithful service, closing out Sabbath School Lesson 13, and standing in prayer for persecuted believers around the world.</p>
+      <h1>Stroudsburg Seventh-day Adventist Church</h1>
+      <p>Welcome to our house of worship. May your heart be renewed and your spirit strengthened by God’s grace and truth today.</p>
       <div class="hero-actions">
-        <a href="#hospitality" class="btn btn-accent"><i class="fa-solid fa-heart"></i> Hospitality Thank You</a>
-        <a href="#momentum" class="btn btn-outline-light"><i class="fa-solid fa-book-bible"></i> Midweek Momentum</a>
+        <a href="#today" class="btn btn-accent"><i class="fa-solid fa-bell"></i> Today's Announcements</a>
+        <a href="https://www.youtube.com/@StroudsburgSDAChurch/" target="_blank" rel="noopener" class="btn btn-outline-light"><i class="fa-brands fa-youtube"></i> Live Stream</a>
       </div>
     </div>
   </header>
@@ -717,137 +668,48 @@
   <!-- Main Content -->
   <main class="container">
 
-    <!-- 1. Hospitality Department Thank You -->
-    <section id="hospitality" class="hospitality-banner">
-      <div class="hospitality-badge">
-        <i class="fa-solid fa-heart"></i> From the Hospitality Team
-      </div>
-      <h2>A Heartfelt Thank You to Our <span>Church Family ❤️</span></h2>
-      <p>
-        As this year comes to a close, the Hospitality Department would like to express our heartfelt gratitude to each and every church member who has supported us throughout the year.
-      </p>
-      <p>
-        Whether you contributed dry produce, financially, prepared a dish, served with a smile, gave your time, washed tablecloths, swept floors, cleaned up, or helped behind the scenes, please know that your kindness and willingness to serve have not gone unnoticed.
-      </p>
-      <p>
-        Every contribution, no matter how big or small, helped make our gatherings special and allowed us to extend love, warmth, and fellowship to our church family.
-      </p>
-      <p>
-        Thank you for being willing hands, loving hearts, and cheerful servants. We truly could not have done it without you! May God richly bless each of you for your generosity, sacrifice, and spirit of service.
-      </p>
-
-      <div class="hospitality-scripture">
-        “For God is not unrighteous to forget your work and labour of love…”<br>
-        <strong style="font-style: normal; color: var(--accent); font-size: 0.92rem;">— Hebrews 6:10</strong>
-      </div>
-
-      <div class="hospitality-signoff">
-        With love and sincere appreciation,<br>
-        <strong>The Hospitality Department</strong><br>
-        <span style="font-size: 0.92rem; color: #cbd5e1;">To God be all the glory! ❤️</span>
-      </div>
-    </section>
-
-    <!-- 2. Sabbath School Midweek Momentum -->
-    <section id="momentum" class="section-card">
+    <!-- Today at Stroudsburg -->
+    <section id="today" class="section-card">
       <h2 class="section-title">
-        <i class="fa-solid fa-book-open"></i> Sabbath School Midweek Momentum
+        <i class="fa-solid fa-bullhorn"></i> Today at Stroudsburg
       </h2>
-      <p class="section-subtitle">Sabbath School Lesson 13 | December 19–25, 2026</p>
+      <p class="section-subtitle">Announcements and ministry notices for Sabbath, December 26, 2026</p>
 
-      <div class="article-content">
-        <div class="lesson-meta-bar">
-          <i class="fa-solid fa-scroll"></i> Lesson 13 &bull; December 19–25, 2026
+      <div class="grid-today">
+        <!-- AYS & End-of-Year Social -->
+        <div class="card-today">
+          <div>
+            <span class="card-tag tag-indigo"><i class="fa-solid fa-gamepad"></i> AY Department</span>
+            <h3>AYS &amp; End-of-Year Social</h3>
+            <p><strong>AYS today at 4:30 / 5:00 PM</strong> <em>(please confirm time)</em>.</p>
+            <p>The AY Department invites all our youth and young-at-hearts to join us <strong>today, immediately following the AY service</strong>, for our End-of-Year Social! Come out and enjoy a night of fun, food, games, laughter, and fellowship as we celebrate the blessings of this past year and create lasting memories together.</p>
+            <p style="font-size: 0.88rem; color: var(--text);">Bring your friends, bring your family, and come ready to have a great time. We look forward to seeing you there!</p>
+          </div>
         </div>
 
-        <p>In a world filled with uncertainty, conflicting opinions, and spiritual confusion, God has not left us without direction. This week's Sabbath School lesson reminds us that the gift of prophecy is a blessing designed to strengthen our faith, reveal God's character, and draw us closer to Jesus Christ.</p>
-
-        <h3 class="article-heading">Prophecy Points Us to Jesus</h3>
-        <p>The purpose of prophecy extends far beyond predicting future events. From Genesis to Revelation, the prophetic word reveals God's plan of redemption through Jesus Christ.</p>
-        <p>As we reflect on the birth of Jesus during this holiday season, we are reminded of God's faithfulness in fulfilling His promises. The same God who fulfilled the promise of Christ's first coming can be trusted to fulfill His promise of a second coming.</p>
-
-        <h3 class="article-heading">A Foundation for Truth</h3>
-        <div class="quote-box-alt">
-          “All Scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness.”<br>
-          <span style="font-size: 0.9rem; font-weight: 600;">— 2 Timothy 3:16, NKJV</span>
-        </div>
-        <p>In an age when information is abundant but truth is often difficult to discern, Scripture remains our spiritual foundation. When Jesus faced temptation in the wilderness, He responded with the words, “It is written” (Matthew 4:4).</p>
-        <p>His example challenges us to measure our beliefs against God's Word rather than popular opinion or personal preference.</p>
-        <p>As Seventh-day Adventists, we also recognize the prophetic ministry of Ellen G. White as a gift that directs us back to Scripture, encourages spiritual growth, and strengthens our relationship with Christ.</p>
-
-        <h3 class="article-heading">A Source of Comfort and Unity</h3>
-        <p>Prophecy is not merely about warnings and judgment. It is also a powerful expression of God's love.</p>
-        <p>In Isaiah 40:1, God declares, “Comfort, yes, comfort My people!” Whatever challenges we face, His promises remind us that we are not forgotten and that our present circumstances are not the end of our story.</p>
-        <p>The prophetic word also calls us to unity. In John 17:20–23, Jesus prayed that His followers would be one. Despite our different backgrounds, cultures, and experiences, we are called to reflect His love through compassion, forgiveness, and service to one another.</p>
-
-        <h3 class="article-heading">Living in the Light</h3>
-        <p>As we approach the end of another year, let us consider whether we are simply studying God's Word or allowing it to transform our lives.</p>
-        <p>May we enter the new year with renewed confidence in God's promises, a deeper commitment to Scripture, and a closer relationship with Jesus.</p>
-
-        <div class="takeaway-box">
-          <h4><i class="fa-solid fa-lightbulb"></i> Key Takeaway</h4>
-          <p>The greatest blessing of prophecy is not knowing what tomorrow holds, but knowing the One who holds tomorrow in His hands.</p>
+        <!-- Pathfinder Club Drive -->
+        <div class="card-today">
+          <div>
+            <span class="card-tag tag-green"><i class="fa-solid fa-campground"></i> Pathfinder Club Drive</span>
+            <h3>Blanket &amp; Sleeping Bag Drive</h3>
+            <p>Please remember our Pathfinder Club is collecting new or slightly used blankets and sleeping bags. Your donations will benefit the homeless.</p>
+            <p style="font-size: 0.88rem; color: var(--text);">
+              <strong>Collection Period:</strong> Blankets and sleeping bags will be collected through <strong>December 31st</strong>. There is a box in the lobby for your donations.
+            </p>
+          </div>
         </div>
 
-        <p style="margin-bottom: 0;">
-          <a href="https://ssnet.org/lessons/26d/less13.html" target="_blank" rel="noopener" class="btn btn-primary">
-            <i class="fa-solid fa-book-bible"></i> Read This Week's Complete Sabbath School Lesson
-          </a>
-        </p>
-      </div>
-    </section>
-
-    <!-- 3. Religious Liberty Feature -->
-    <section id="liberty" class="section-card">
-      <h2 class="section-title">
-        <i class="fa-solid fa-scale-balanced"></i> Religious Liberty: While We Worship Freely, Others Worship at a Cost
-      </h2>
-      <p class="section-subtitle">Standing in prayer and principle for persecuted believers around the world</p>
-
-      <div class="article-content">
-        <div class="quote-box-alt">
-          “Remember them that are in bonds, as bound with them; and them which suffer adversity, as being yourselves also in the body.”<br>
-          <span style="font-size: 0.9rem; font-weight: 600;">— Hebrews 13:3, KJV</span>
+        <!-- Adventurer Club Drive -->
+        <div class="card-today">
+          <div>
+            <span class="card-tag tag-gold"><i class="fa-solid fa-mitten"></i> Adventurer Club Drive</span>
+            <h3>Cold Weather Shelter Drive</h3>
+            <p>The <strong>Stroudsburg Gems Adventurer Club</strong> is collecting <strong>blankets, socks, hats, and gloves</strong> to donate to the <strong>Stroudsburg Wesleyan Church’s Cold Weather Shelter</strong>. These items will help families, including children, during the cold winter months.</p>
+            <p style="font-size: 0.88rem; color: var(--text);">
+              <strong>Collection Deadline:</strong> January 16th. Let’s come together to make a difference and bless those in need!
+            </p>
+          </div>
         </div>
-
-        <p>During this season, churches throughout the United States gather openly for worship, music, fellowship, and community service. We announce our programs publicly, invite our neighbors, stream our services online, and enter our sanctuaries without expecting the government or an angry mob to stop us.</p>
-        <p>Yet for many believers around the world, gathering for worship still requires great courage.</p>
-        <p>In <strong>India</strong>, Human Rights Watch recently reported an increase in attacks against Christians. Vigilante groups have allegedly threatened pastors and worshippers, vandalized churches, and disrupted prayer meetings and funerals. Authorities have also been accused of failing to protect religious minorities and allowing laws intended to prevent forced religious conversion to be misused against peaceful Christian activity.</p>
-        <p>In <strong>Myanmar</strong>, a Catholic church in Karen State was reportedly destroyed in a military bombing on December 12, less than two weeks before Christmas. Homes surrounding the church were also damaged. For the affected congregation, this season is not marked by decorated sanctuaries and peaceful services, but by displacement, danger, and loss.</p>
-        <p>In <strong>Iran</strong>, Christian converts may face surveillance, arrest, and imprisonment for gathering in house churches or openly practicing their faith. Some have experienced their first opportunity to worship freely in a church building only after fleeing their homeland.</p>
-        <p>These reports remind us that religious liberty is not an abstract political issue. It concerns real people, parents, children, pastors, and congregations who simply want to pray, read Scripture, gather peacefully, and follow their consciences.</p>
-
-        <h3 class="article-heading">When Worship Requires Courage</h3>
-        <p>The early Christian church understood this kind of pressure. The apostles were commanded to stop teaching in the name of Jesus. Their response was respectful but firm:</p>
-        <div class="quote-box-alt">
-          “We ought to obey God rather than men.”<br>
-          <span style="font-size: 0.9rem; font-weight: 600;">— Acts 5:29, KJV</span>
-        </div>
-        <p>They did not seek persecution, nor did they provoke the authorities unnecessarily. But when human commands directly conflicted with God’s commands, their loyalty remained with Christ.</p>
-        <p>Throughout history, faithful believers have faced the same decision. Some worshipped secretly in homes. Some hid their Bibles. Others traveled great distances to receive Christian instruction. Many accepted imprisonment, exile, or death rather than deny their faith.</p>
-        <p>Their experiences should cause us to ask: <strong>What are we doing with the freedom we possess?</strong></p>
-        <p>We have access to Bibles, yet they may remain unopened. We are free to attend worship, yet other activities easily take priority. We can share the gospel without fear of imprisonment, yet we sometimes remain silent because witnessing may feel inconvenient or uncomfortable.</p>
-        <p>The courage of persecuted believers should not make us feel merely guilty. It should awaken gratitude, prayer, and renewed faithfulness.</p>
-
-        <h3 class="article-heading">Liberty Must Be Defended for Everyone</h3>
-        <p>As Christians, we naturally feel concern when fellow Christians are persecuted. But genuine religious liberty cannot be limited only to those who share our beliefs.</p>
-        <p>Freedom of conscience must also protect Jews, Muslims, Hindus, people of other faiths, and those who profess no religion. If government can suppress one peaceful religious minority, the same power can eventually be used against another.</p>
-        <p>Seventh-day Adventists understand this principle from our own history. Sabbathkeepers have been fined, arrested, and imprisoned under laws enforcing Sunday observance. Many who supported those laws believed they were defending Christianity and public morality. Yet civil power was being used to compel a religious practice.</p>
-        <p>This is why we must defend freedom of conscience for all people, not merely because the Constitution grants it, but because God Himself does not force the conscience.</p>
-        <p>Jesus invites; He does not compel. He says, “If any man will come after me” (Matthew 16:24). The choice must remain with the individual.</p>
-
-        <h3 class="article-heading">A Prophetic Responsibility</h3>
-        <p>Bible prophecy warns that religious persecution will not remain confined to distant countries. Revelation 13 describes a final union of religious influence and civil authority in which worship will be enforced and economic pressure used against those who refuse to conform.</p>
-        <p>We should not use the suffering of others to make sensational predictions. However, their experiences show us how quickly freedom can disappear when fear, nationalism, prejudice, and government power are combined.</p>
-        <p>Our preparation for the final crisis is not political anger or hostility toward those who disagree with us. It is a settled relationship with Christ, a conscience trained by Scripture, and a love strong enough to defend the rights of others.</p>
-
-        <h3 class="article-heading">Remember Those Who Suffer</h3>
-        <p>What can we do?</p>
-        <p>We can pray specifically for persecuted believers and their families. We can remain informed through reliable sources rather than reacting to exaggerated social-media claims. We can support reputable organizations that provide legal assistance, humanitarian aid, and advocacy. We can respectfully contact public officials when religious minorities face injustice.</p>
-        <p>Most importantly, we can use our present freedom faithfully. We can worship, study, serve, and share Christ while the doors remain open.</p>
-        <p style="font-weight: 600; color: var(--primary-dark); margin-bottom: 0;">
-          This week, as we enter our sanctuary without fear, let us remember those who worship behind locked doors, in damaged churches, in prison cells, or in secret gatherings. Let us pray that God will protect them, strengthen their faith, comfort their families, and give them courage. And may their faithfulness remind us never to take religious liberty for granted.
-        </p>
       </div>
     </section>
 
@@ -856,7 +718,7 @@
       <h2 class="section-title">
         <i class="fa-solid fa-images"></i> Event Flyers &amp; Community Outreach
       </h2>
-      <p class="section-subtitle">Details and flyers for upcoming socials, community drives, and retreats</p>
+      <p class="section-subtitle">Details and flyers for today’s social, winter donation drives, and upcoming retreats</p>
 
       <div class="flyer-grid">
         <!-- AY End-of-Year Social Flyer -->
@@ -871,36 +733,12 @@
           <div class="flyer-body">
             <span class="flyer-tag" style="background: #e0e7ff; color: #3730a3;">AY Department</span>
             <h3>End-of-Year Social</h3>
-            <p>The AY Department invites all our youth and the young at heart to join us <strong>this Sabbath, December 26th, immediately following the AY service</strong> for fun, food, games, laughter, and fellowship!</p>
+            <p>Join our youth and young-at-hearts <strong>today, immediately following the AY service</strong>, for a night of fun, food, games, laughter, and fellowship!</p>
             <ul class="meta-list">
-              <li><i class="fa-regular fa-calendar-check"></i> <strong>Saturday, December 26, 2026</strong></li>
-              <li><i class="fa-regular fa-clock"></i> <strong>Immediately following AY Service</strong></li>
+              <li><i class="fa-regular fa-calendar-check"></i> <strong>Today — Saturday, December 26, 2026</strong></li>
+              <li><i class="fa-regular fa-clock"></i> <strong>Immediately following AY Service (4:30/5:00 PM)</strong></li>
               <li><i class="fa-solid fa-gamepad"></i> Fun, Food, Games, Laughter &amp; Fellowship</li>
             </ul>
-          </div>
-        </div>
-
-        <!-- Christmas Day Community Lunch Flyer -->
-        <div class="flyer-card">
-          <div class="flyer-img-wrap">
-            <img 
-              src="https://stroudsburgsdachurch.org/wp-content/uploads/2026/11/BCFCF24F-E657-43A9-BFF0-E3BC528A2F6C.png" 
-              alt="Christmas Day Community Lunch Flyer" 
-              class="flyer-img"
-            />
-          </div>
-          <div class="flyer-body">
-            <span class="flyer-tag" style="background: #fee2e2; color: #991b1b;">Community Outreach</span>
-            <h3>Christmas Day Community Lunch</h3>
-            <p>Join us this Friday on Christmas Day as we share a warm holiday meal, joy, and Christ's love with neighbors and families in our community.</p>
-            <ul class="meta-list">
-              <li><i class="fa-regular fa-calendar-check"></i> <strong>Friday, December 25, 2026</strong></li>
-              <li><i class="fa-solid fa-utensils"></i> Free Holiday Meal &amp; Warm Fellowship</li>
-              <li><i class="fa-solid fa-location-dot"></i> Stroudsburg SDA Church</li>
-            </ul>
-            <p style="font-size: 0.88rem; color: var(--text-muted); font-style: italic; margin-bottom: 0;">
-              <i class="fa-solid fa-circle-info"></i> Online registration via the form has closed.
-            </p>
           </div>
         </div>
 
@@ -944,6 +782,12 @@
           </div>
         </div>
       </div>
+
+      <!-- Fellowship Potluck Food Allergen Notice -->
+      <div class="allergen-alert">
+        <strong><i class="fa-solid fa-triangle-exclamation"></i> Fellowship Potluck &amp; Food Allergen Caution</strong>
+        When participating in church family potlucks—whether bringing a dish to share or selecting from the table—please exercise caution and clearly label dishes containing <strong>any common food allergens</strong> (including peanuts, tree nuts, dairy, eggs, wheat/gluten, soy, and sesame) so members and guests with food allergies or sensitivities can dine safely.
+      </div>
     </section>
 
     <!-- This Week at Stroudsburg & Church Quick Links -->
@@ -974,6 +818,13 @@
           </a>
         </div>
 
+        <!-- Senior Ministry Winter Hiatus -->
+        <div class="rhythm-box">
+          <h4><i class="fa-solid fa-snowflake"></i> New Beginnings Senior Ministry</h4>
+          <div class="rhythm-schedule">On Winter Hiatus</div>
+          <p>The New Beginnings Senior Ministry is on hiatus for the winter season. Meetings will resume after the winter in 2027.</p>
+        </div>
+
         <!-- Latest Church Updates -->
         <div class="rhythm-box">
           <h4><i class="fa-solid fa-newspaper"></i> Church News &amp; Updates</h4>
@@ -991,31 +842,9 @@
       <h2 class="section-title">
         <i class="fa-solid fa-calendar-check"></i> Upcoming Events
       </h2>
-      <p class="section-subtitle">Mark your calendars for these upcoming outreach drives, worship services, retreats, and fellowships</p>
+      <p class="section-subtitle">Mark your calendars for these upcoming worship services, outreach drives, and retreats</p>
 
       <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-date">
-            <span class="month">Dec</span>
-            <span class="day">25</span>
-          </div>
-          <div class="timeline-body">
-            <h4>Christmas Day Community Lunch</h4>
-            <p><strong>Friday, December 25, 2026.</strong> Serving a warm Christmas Day meal and sharing fellowship with our local community. <em>Online registration has closed.</em></p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-date">
-            <span class="month">Dec</span>
-            <span class="day">26</span>
-          </div>
-          <div class="timeline-body">
-            <h4>AY Department End-of-Year Social</h4>
-            <p><strong>This Sabbath, December 26, 2026, immediately following the AY service.</strong> Open to all youth and the young at heart for a night of fun, food, games, laughter, and fellowship.</p>
-          </div>
-        </div>
-
         <div class="timeline-item">
           <div class="timeline-date">
             <span class="month">Dec</span>
@@ -1023,7 +852,7 @@
           </div>
           <div class="timeline-body">
             <h4>End of Year Communion Service &amp; Blanket Drive Conclusion</h4>
-            <p><strong>Thursday, December 31, 2026.</strong> Remember to prepare your hearts for our <strong>End of Year Communion Service</strong>. This is also the final day to place new or slightly used blankets and sleeping bags in the lobby collection box for the homeless.</p>
+            <p><strong>Thursday, December 31, 2026 at 7:00 PM.</strong> Remember to prepare your hearts for our <strong>End of Year Communion Service</strong>. This is also the final day to place new or slightly used blankets and sleeping bags in the lobby collection box for the homeless.</p>
           </div>
         </div>
 
@@ -1033,8 +862,8 @@
             <span class="day">16</span>
           </div>
           <div class="timeline-body">
-            <h4>Stroudsburg Gems Adventurer Club Resumes</h4>
-            <p><strong>Saturday, January 16, 2027 (4:00 – 5:30 PM).</strong> Adventurer Club meetings resume following the holiday break.</p>
+            <h4>Adventurer Club Cold Weather Shelter Drive Deadline &amp; Meetings Resume</h4>
+            <p><strong>Saturday, January 16, 2027.</strong> Collection deadline for the Stroudsburg Gems Adventurer Club drive (blankets, socks, hats, and gloves for Stroudsburg Wesleyan Church’s Cold Weather Shelter). Adventurer Club meetings also resume following the holiday break.</p>
           </div>
         </div>
 
@@ -1045,7 +874,7 @@
           </div>
           <div class="timeline-body">
             <h4>PA Conference One-Day Marriage Retreat</h4>
-            <p><strong>Saturday, February 27, 2027 (10:00 AM – 5:00 PM) at the Hershey Country Club.</strong> Theme: <em>The Marriage Tune-Up: Keep the Spark. Enjoy the Ride.</em> Featuring Steven and Tamara Conway. Register at <a href="https://www.paconference.org/events" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 700;">www.paconference.org/events</a>.</p>
+            <p><strong>Saturday, February 27, 2027 (10:00 AM – 5:00 PM) at the Hershey Country Club.</strong> Theme: <em>“The Marriage Tune-Up: Keep the Spark. Enjoy the Ride.”</em> Featuring Steven and Tamara Conway. Register at <a href="https://www.paconference.org/events" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 700;">www.paconference.org/events</a>.</p>
           </div>
         </div>
 
@@ -1074,7 +903,7 @@
         <h4><i class="fa-solid fa-heart"></i> PA Conference One-Day Marriage Retreat</h4>
         <p>
           <strong>Saturday, February 27, 2027 (10:00 AM – 5:00 PM) at the Hershey Country Club.</strong><br>
-          Theme: <em>The Marriage Tune-Up: Keep the Spark. Enjoy the Ride.</em> Featuring <strong>Steven and Tamara Conway</strong>.
+          Theme: <em>“The Marriage Tune-Up: Keep the Spark. Enjoy the Ride.”</em> Featuring <strong>Steven and Tamara Conway</strong>.
         </p>
         <a href="https://www.paconference.org/events" target="_blank" rel="noopener">Register and secure your spot at www.paconference.org/events &rarr;</a>
       </div>
