@@ -23,7 +23,7 @@ body:
     id: date_label
     attributes:
       label: Display Date
-      description: Example: "Sabbath, December 26, 2026" or "Wednesday, December 30, 2026"
+      description: 'Example: "Sabbath, December 26, 2026" or "Wednesday, December 30, 2026"'
       placeholder: Sabbath, December 26, 2026
     validations:
       required: true
@@ -42,7 +42,7 @@ body:
     id: flyers_and_notes
     attributes:
       label: Flyer URLs & Special Instructions (Optional)
-      description: Include any new flyer image URLs, registration links to add/remove, or specific edits (e.g., "Remove Christmas lunch link", "Add allergen notice").
+      description: 'Include any new flyer image URLs, registration links to add/remove, or specific edits (e.g., "Remove Christmas lunch link", "Add allergen notice").'
       placeholder: |
         - AY Flyer: https://stroudsburgsdachurch.org/wp-content/uploads/...
         - Remove expired event X
